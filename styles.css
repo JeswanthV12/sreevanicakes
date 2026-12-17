@@ -772,28 +772,6 @@ p:last-child {
   transform: scale(1.035);
 }
 
-.gallery-label {
-  display: flex;
-  padding: 1.15rem 1.25rem 1.25rem;
-  flex-direction: column;
-  border-top: 1px solid var(--line);
-}
-
-.gallery-label strong {
-  color: var(--cocoa);
-  font-family: var(--font-heading);
-  font-size: 1.2rem;
-}
-
-.gallery-label span {
-  margin-top: 0.15rem;
-  color: var(--muted);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 .gallery-dialog {
   width: min(94vw, 1050px);
   height: min(92vh, 900px);
