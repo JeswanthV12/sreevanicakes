@@ -1,18 +1,25 @@
 :root {
-  --cream: #fff8f3;
+  --cream: #fff8f1;
   --surface: #ffffff;
-  --blush: #f2e3df;
-  --blush-light: #fbefeb;
-  --cocoa: #5a3542;
-  --cocoa-dark: #452832;
-  --mauve: #7c586d;
-  --peach: #c87965;
-  --gold: #b48a52;
-  --ink: #2f2528;
-  --muted: #6f6265;
-  --line: #e7d9d4;
-  --shadow-sm: 0 8px 24px rgba(63, 39, 46, 0.08);
-  --shadow-lg: 0 24px 60px rgba(63, 39, 46, 0.15);
+  --blush: #fbe4dd;
+  --blush-light: #fff0ea;
+  --berry: #713650;
+  --coral: #e87862;
+  --lavender: #9b82c4;
+  --pistachio: #a8b86a;
+  --butter: #f1c75b;
+  --sky: #78b7d0;
+  --plum: #34232e;
+  --cocoa: var(--berry);
+  --cocoa-dark: #54253b;
+  --mauve: #765681;
+  --peach: var(--coral);
+  --gold: #c49332;
+  --ink: var(--plum);
+  --muted: #6d5b63;
+  --line: #ead8dc;
+  --shadow-sm: 0 8px 24px rgba(52, 35, 46, 0.09);
+  --shadow-lg: 0 24px 60px rgba(52, 35, 46, 0.16);
   --radius-sm: 12px;
   --radius-md: 20px;
   --radius-lg: 30px;
@@ -148,8 +155,8 @@ p:last-child {
   top: 0;
   z-index: 100;
   min-height: var(--header-height);
-  background: rgba(255, 248, 243, 0.94);
-  border-bottom: 1px solid rgba(90, 53, 66, 0.09);
+  background: rgba(255, 248, 241, 0.94);
+  border-bottom: 1px solid rgba(113, 54, 80, 0.11);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
 }
@@ -173,7 +180,7 @@ p:last-child {
   width: 68px;
   height: 68px;
   border-radius: 50%;
-  box-shadow: 0 5px 16px rgba(90, 53, 66, 0.12);
+  box-shadow: 0 5px 18px rgba(113, 54, 80, 0.16);
 }
 
 .site-nav {
@@ -314,7 +321,7 @@ p:last-child {
 }
 
 .eyebrow--light {
-  color: #f3cbc0;
+  color: #ffdca1;
 }
 
 .hero {
@@ -322,7 +329,8 @@ p:last-child {
   min-height: calc(88vh - var(--header-height));
   color: var(--surface);
   background-image:
-    linear-gradient(90deg, rgba(47, 37, 40, 0.94) 0%, rgba(47, 37, 40, 0.82) 37%, rgba(47, 37, 40, 0.28) 64%, rgba(47, 37, 40, 0.06) 100%),
+    radial-gradient(circle at 18% 90%, rgba(232, 120, 98, 0.28), transparent 30%),
+    linear-gradient(90deg, rgba(52, 35, 46, 0.96) 0%, rgba(113, 54, 80, 0.86) 38%, rgba(113, 54, 80, 0.28) 65%, rgba(52, 35, 46, 0.06) 100%),
     url("images/hook.jpg");
   background-position: center;
   background-size: cover;
@@ -335,7 +343,7 @@ p:last-child {
   bottom: -85px;
   width: 180px;
   height: 180px;
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 2px solid rgba(241, 199, 91, 0.55);
   border-radius: 50%;
   content: "";
 }
@@ -370,7 +378,9 @@ p:last-child {
 }
 
 .section--tinted {
-  background: var(--blush-light);
+  background:
+    radial-gradient(circle at 8% 12%, rgba(241, 199, 91, 0.13) 0 90px, transparent 91px),
+    linear-gradient(135deg, #fff0e9, #f4edfb);
 }
 
 .section-lede {
@@ -456,7 +466,7 @@ p:last-child {
   z-index: -1;
   width: 65%;
   height: 65%;
-  background: var(--blush);
+  background: #e9ddf5;
   border-radius: var(--radius-lg);
   content: "";
 }
@@ -475,7 +485,7 @@ p:last-child {
   bottom: 35px;
   padding: 0.85rem 1.2rem;
   color: var(--surface);
-  background: var(--mauve);
+  background: var(--lavender);
   border-radius: 999px;
   box-shadow: var(--shadow-sm);
   font-family: var(--font-heading);
@@ -496,6 +506,18 @@ p:last-child {
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
   overflow: hidden;
+}
+
+.featured-card:nth-child(1) {
+  background: #f1e9fb;
+}
+
+.featured-card:nth-child(2) {
+  background: #e8f5f9;
+}
+
+.featured-card:nth-child(3) {
+  background: #fff2cf;
 }
 
 .featured-card--tall {
@@ -539,6 +561,14 @@ p:last-child {
   font-weight: 700;
 }
 
+.process-grid li:nth-child(2) > span {
+  color: var(--lavender);
+}
+
+.process-grid li:nth-child(3) > span {
+  color: #71823e;
+}
+
 .process-grid p {
   color: var(--muted);
 }
@@ -547,8 +577,10 @@ p:last-child {
   position: relative;
   padding-block: clamp(5rem, 9vw, 8rem);
   background:
-    radial-gradient(circle at 12% 50%, rgba(200, 121, 101, 0.13) 0 130px, transparent 131px),
-    linear-gradient(135deg, var(--blush-light), var(--cream));
+    radial-gradient(circle at 12% 50%, rgba(232, 120, 98, 0.2) 0 130px, transparent 131px),
+    radial-gradient(circle at 86% 24%, rgba(155, 130, 196, 0.17) 0 110px, transparent 111px),
+    radial-gradient(circle at 52% -28%, rgba(241, 199, 91, 0.2) 0 150px, transparent 151px),
+    linear-gradient(135deg, #fff0e8, #f6f0fb 58%, #eaf6f9);
   border-bottom: 1px solid var(--line);
   overflow: hidden;
 }
@@ -559,7 +591,7 @@ p:last-child {
   right: -100px;
   width: 300px;
   height: 300px;
-  border: 1px solid rgba(124, 88, 109, 0.16);
+  border: 2px solid rgba(120, 183, 208, 0.28);
   border-radius: 50%;
   content: "";
 }
@@ -599,8 +631,8 @@ p:last-child {
   min-height: 390px;
   padding: 2.25rem;
   grid-column: span 2;
-  background: var(--surface);
-  border: 1px solid var(--line);
+  background: #fff7dc;
+  border: 1px solid #efd991;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
   overflow: hidden;
@@ -608,18 +640,23 @@ p:last-child {
 
 .flavor-card:nth-child(4) {
   grid-column: 2 / span 2;
+  background: #eff5df;
+  border-color: #ccd99e;
 }
 
 .flavor-card--blush {
-  background: var(--blush-light);
+  background: #ffe9e2;
+  border-color: #f3bcae;
 }
 
 .flavor-card--mauve {
-  background: #f1e9ef;
+  background: #f1eafb;
+  border-color: #cfbfe7;
 }
 
 .flavor-card--gold {
-  background: #f7efe3;
+  background: #e7f4f9;
+  border-color: #acd5e4;
 }
 
 .flavor-number {
@@ -678,6 +715,24 @@ p:last-child {
   border-radius: var(--radius-md);
 }
 
+.size-grid > div:nth-child(1),
+.size-grid > div:nth-child(6) {
+  background: #fff6d9;
+  border-color: #ecd78f;
+}
+
+.size-grid > div:nth-child(2),
+.size-grid > div:nth-child(5) {
+  background: #f1eafb;
+  border-color: #d1c1e7;
+}
+
+.size-grid > div:nth-child(3),
+.size-grid > div:nth-child(4) {
+  background: #e8f5f8;
+  border-color: #b6dce7;
+}
+
 .size-grid strong {
   color: var(--cocoa);
   font-family: var(--font-heading);
@@ -703,6 +758,7 @@ p:last-child {
   gap: 2rem;
   background: var(--surface);
   border: 1px solid var(--line);
+  border-left: 5px solid var(--coral);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
 }
@@ -732,6 +788,8 @@ p:last-child {
 }
 
 .gallery-card {
+  --gallery-accent: var(--coral);
+  --gallery-tint: #fff0ea;
   display: flex;
   width: 100%;
   padding: 0;
@@ -739,6 +797,7 @@ p:last-child {
   text-align: left;
   background: var(--surface);
   border: 1px solid var(--line);
+  border-top: 4px solid var(--gallery-accent);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
   cursor: zoom-in;
@@ -749,6 +808,31 @@ p:last-child {
 .gallery-card:hover {
   box-shadow: var(--shadow-lg);
   transform: translateY(-5px);
+}
+
+.gallery-card:nth-child(6n + 2) {
+  --gallery-accent: var(--butter);
+  --gallery-tint: #fff7dd;
+}
+
+.gallery-card:nth-child(6n + 3) {
+  --gallery-accent: var(--pistachio);
+  --gallery-tint: #f0f5e2;
+}
+
+.gallery-card:nth-child(6n + 4) {
+  --gallery-accent: var(--sky);
+  --gallery-tint: #e9f5f9;
+}
+
+.gallery-card:nth-child(6n + 5) {
+  --gallery-accent: var(--lavender);
+  --gallery-tint: #f2ecfa;
+}
+
+.gallery-card:nth-child(6n + 6) {
+  --gallery-accent: var(--berry);
+  --gallery-tint: #f7e9ef;
 }
 
 .gallery-image {
@@ -776,6 +860,7 @@ p:last-child {
   display: block;
   padding: 1.15rem 1.25rem 1.25rem;
   border-top: 1px solid var(--line);
+  background: var(--gallery-tint);
 }
 
 .gallery-label strong {
@@ -899,7 +984,9 @@ p:last-child {
 .site-footer {
   padding-top: 4rem;
   color: rgba(255, 255, 255, 0.72);
-  background: var(--ink);
+  background: var(--plum);
+  border-top: 5px solid var(--coral);
+  border-image: linear-gradient(90deg, var(--coral), var(--butter), var(--pistachio), var(--sky), var(--lavender)) 1;
 }
 
 .footer-grid {
@@ -1073,7 +1160,8 @@ p:last-child {
 
   .hero {
     background-image:
-      linear-gradient(90deg, rgba(47, 37, 40, 0.95) 0%, rgba(47, 37, 40, 0.82) 65%, rgba(47, 37, 40, 0.45) 100%),
+      radial-gradient(circle at 18% 90%, rgba(232, 120, 98, 0.28), transparent 34%),
+      linear-gradient(90deg, rgba(52, 35, 46, 0.96) 0%, rgba(113, 54, 80, 0.86) 65%, rgba(52, 35, 46, 0.5) 100%),
       url("images/hook.jpg");
     background-position: 64% center;
   }
