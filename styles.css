@@ -543,39 +543,6 @@ p:last-child {
   color: var(--muted);
 }
 
-.section--cta {
-  padding-block: clamp(3.5rem, 7vw, 6.5rem);
-}
-
-.cta-panel {
-  display: flex;
-  min-height: 300px;
-  padding: clamp(2.5rem, 6vw, 5rem);
-  align-items: center;
-  justify-content: space-between;
-  gap: 3rem;
-  color: rgba(255, 255, 255, 0.82);
-  background:
-    radial-gradient(circle at 86% 15%, rgba(255, 255, 255, 0.12) 0 55px, transparent 56px),
-    var(--cocoa);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
-  overflow: hidden;
-}
-
-.cta-panel > div {
-  max-width: 680px;
-}
-
-.cta-panel h2 {
-  margin-bottom: 0.75rem;
-  color: var(--surface);
-}
-
-.cta-panel .button {
-  flex: 0 0 auto;
-}
-
 .page-hero {
   position: relative;
   padding-block: clamp(5rem, 9vw, 8rem);
@@ -1173,13 +1140,6 @@ p:last-child {
 
   .process-grid {
     gap: 2.5rem;
-  }
-
-  .cta-panel {
-    min-height: 0;
-    padding: 2.5rem 1.5rem;
-    align-items: flex-start;
-    flex-direction: column;
   }
 
   .order-note {
